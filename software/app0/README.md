@@ -37,6 +37,6 @@ node --test test/unit.mjs test/calib.mjs test/server.mjs
 
 ## 公开版说明
 
-- 本目录只含代码和文档。测试数据、基准图和 `public/samples/` 样片未随仓库发布；文档和测试中出现的 `astro-trial/`、`test/full55/` 指本地试验数据目录。
-- 样片所用的 NGC 2264 数据来自 [Everything Open 2026 Siril 教程](https://astropix.s3.amazonaws.com/Everything_Open_2026_Siril_Tutorial.zip)，可自行下载后生成。
+- 本目录含代码、文档和 `public/samples/` 样片；测试数据和基准图未随仓库发布，文档和测试中出现的 `astro-trial/`、`test/full55/` 指本地试验数据目录。
+- 样片所用的 NGC 2264 数据来自 [Everything Open 2026 Siril 教程](https://astropix.s3.amazonaws.com/Everything_Open_2026_Siril_Tutorial.zip)，样片由该数据处理生成。
 - `public/vendor/libraw/` 为第三方 LibRaw 的 WASM 构建，许可证见该目录（LGPL-2.1 / CDDL-1.0 双许可）。

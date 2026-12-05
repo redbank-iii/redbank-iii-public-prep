@@ -1,0 +1,15 @@
+# Full-night scenario for 2026-11-30 (UTC times). Nothing here is visible to the observatory
+# code except through the simulated devices and images.
+mount_model_arcmin: {MM_IH: 55, MM_ID: -38}   # ~1 deg pointing error, typical of a rough AZ-GTi alignment
+psf_fwhm_arcsec: 30                           # ~2.5 px FWHM, like a 50mm lens at f/2.8
+keep_full_every: 100                          # keep 1 full frame per 100 (disk on this Mac is nearly full)
+exposure_timeout_pad_s: 20
+clouds:
+  - {start: "2026-11-30T11:38:00", end: "2026-11-30T11:58:00", mag: 3.5, ramp_min: 3}   # passing cloud: hold, no park
+  - {start: "2026-11-30T17:05:00", end: "2026-11-30T18:05:00", mag: 6.0, ramp_min: 5}   # cloud bank: hold -> park -> resume
+faults:
+  - {at: "2026-11-30T15:35:00", type: camera_crash}        # driver killed mid-exposure; indiserver restarts it
+  - {at: "2026-11-30T19:10:00", type: camera_hang, minutes: 12}
+  - {at: "2026-11-30T20:20:00", type: mount_disconnect}
+  - {at: "2026-11-30T20:45:00", type: server_crash, down_s: 300}   # recoverable: full reconnect
+  - {at: "2026-11-30T21:15:00", type: camera_dead}                 # unrecoverable: must end in SAFE_STOP + park

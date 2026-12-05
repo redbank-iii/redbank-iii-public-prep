@@ -1,0 +1,6 @@
+# Short run that must end in SAFE_STOP: the camera dies for good (driver crashes on every restart).
+mount_model_arcmin: {MM_IH: 55, MM_ID: -38}
+psf_fwhm_arcsec: 30
+exposure_timeout_pad_s: 20
+faults:
+  - {at: "2026-11-30T11:30:00", type: camera_dead}

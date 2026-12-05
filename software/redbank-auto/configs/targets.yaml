@@ -1,0 +1,82 @@
+# Targets. Event targets (eclipsing/transit) get priority windows from their ephemeris.
+# Ephemerides are literature values; check AAVSO VSX / ExoClock before real use (O-C drifts).
+targets:
+  - name: RZ Cas
+    ra: "02:48:55.51"
+    dec: "+69:38:03.4"
+    mag: 6.18
+    type: eclipsing
+    epoch: 2443200.3063      # HJD Min I (GCVS)
+    period: 1.1952499
+    depth_mag: 1.54
+    duration_h: 4.3
+    priority: 10
+    exposure_s: 30
+    auid: "000-BBC-469"
+    comment: Algol-type, classic AAVSO EB target
+  - name: WASP-33 b
+    ra: "02:26:51.06"
+    dec: "+37:33:01.7"
+    mag: 8.14
+    type: transit
+    epoch: 2454163.22373     # BJD_TDB (Collier Cameron et al. 2010)
+    period: 1.2198669
+    rp: 0.1066
+    a: 3.69
+    inc: 86.63
+    priority: 8
+    exposure_s: 60
+  - name: HD 189733 b
+    ra: "20:00:43.71"
+    dec: "+22:42:39.1"
+    mag: 7.67
+    type: transit
+    epoch: 2454279.436714    # BJD (Agol et al. 2010)
+    period: 2.21857567
+    rp: 0.1553
+    a: 8.81
+    inc: 85.71
+    priority: 9
+    exposure_s: 60
+  - name: delta Cep
+    ra: "22:29:10.27"
+    dec: "+58:24:54.7"
+    mag: 3.48
+    type: monitor
+    priority: 3
+    exposure_s: 10
+  - name: SS Cyg
+    ra: "21:42:42.80"
+    dec: "+43:35:09.9"
+    mag: 8.0
+    type: monitor
+    priority: 4
+    exposure_s: 60
+  - name: Mira
+    ra: "02:19:20.79"
+    dec: "-02:58:39.5"
+    mag: 6.5
+    type: monitor
+    priority: 3
+    exposure_s: 20
+  - name: R Leo
+    ra: "09:47:33.49"
+    dec: "+11:25:43.7"
+    mag: 7.0
+    type: monitor
+    priority: 3
+    exposure_s: 20
+  - name: Z UMa
+    ra: "11:56:30.22"
+    dec: "+57:52:17.6"
+    mag: 6.2
+    type: monitor
+    priority: 3
+    exposure_s: 20
+  - name: V CVn
+    ra: "13:19:27.78"
+    dec: "+45:31:37.6"
+    mag: 6.5
+    type: monitor
+    priority: 3
+    exposure_s: 20

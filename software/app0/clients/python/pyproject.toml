@@ -1,0 +1,12 @@
+[project]
+name = "redbank"
+version = "0.1.0"
+description = "红岸观测网 Python 客户端（astroquery 风格）：检索、下载、任务光变曲线"
+requires-python = ">=3.9"
+dependencies = []
+optional-dependencies = { astropy = ["astropy>=5"] }
+license = { text = "MIT" }
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"

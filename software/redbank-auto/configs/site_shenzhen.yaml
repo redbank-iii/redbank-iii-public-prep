@@ -1,0 +1,10 @@
+# Observing site. Coordinates are only used locally; publish at 0.1 deg precision.
+name: shenzhen-node1
+lat: 22.54
+lon: 114.06
+elev: 50
+timezone: Asia/Shanghai
+min_alt_deg: 25          # nothing below this (buildings, airmass)
+sun_alt_dark_deg: -12    # nautical twilight is dark enough for V<10 targets with 50mm
+moon_min_sep_deg: 20
+park: {ha_h: -6.0, dec_deg: 0.0}   # EQ home with counterweight down, pointing west horizon

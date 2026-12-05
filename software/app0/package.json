@@ -1,0 +1,23 @@
+{
+  "name": "app0",
+  "version": "0.2.0",
+  "private": true,
+  "description": "红岸观测网：本机出片（0号内核）+ 分布式观测网络平台（站点、任务、开放数据、SIA2）",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "serve": "node server/index.mjs",
+    "seed": "node server/seed.mjs",
+    "test": "node --test test/unit.mjs test/calib.mjs test/server.mjs",
+    "test:server": "node --test test/server.mjs",
+    "test:formats": "node --test test/formats/",
+    "bench": "node test/bench.mjs",
+    "bench:reuse": "node test/bench.mjs --reuse",
+    "matrix": "node test/matrix.mjs",
+    "fixtures": "node test/gen-fixtures.mjs",
+    "e2e": "python3 test/e2e.py",
+    "e2e:full": "python3 test/e2e.py --full"
+  }
+}

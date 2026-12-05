@@ -1,0 +1,12 @@
+test/out/
+test/sample/
+test/full55/
+.vercel/
+node_modules/
+.DS_Store
+scratch/
+# 测试产物（大文件不进 git）
+test/**/*.fits
+test/**/*.fit
+var/
+clients/python/**/__pycache__/

@@ -1,0 +1,33 @@
+# Redbank node 1: AZ-GTi (EQ mode) + ZWO ASI585MC + Canon EF 50mm f/1.8 (stopped to f/2.8)
+mount:
+  driver: indi            # indi | alpaca
+  indi_device: Telescope Simulator       # real: "AZ-GTI" (indi_azgti_telescope) or "EQMod Mount"
+  alpaca: {host: 127.0.0.1, port: 11111, device_number: 0}
+  slew_timeout_s: 180
+  settle_s: 3
+camera:
+  driver: indi
+  indi_device: CCD Simulator             # real: "ZWO CCD ASI585MC"
+  alpaca: {host: 127.0.0.1, port: 11111, device_number: 0}
+  width: 3840
+  height: 2160
+  pixel_um: 2.9
+  gain: 200
+  offset: 10
+  bayer: RGGB              # OSC; photometry uses the green channel -> AAVSO filter TG
+  exposure_timeout_pad_s: 60
+optics:
+  focal_mm: 50
+  aperture_mm: 18
+astrometry:
+  solver: solve-field
+  index_dir: data/index
+  max_pointing_err_arcmin: 10    # recenter if worse
+  max_center_iterations: 3
+weather:
+  baseline_frames: 3
+  cloud_ratio: 0.4        # star count below 40% of baseline => cloudy
+  cloudy_frames: 2        # consecutive cloudy frames before hold
+  clear_ratio: 0.7        # star count must recover to 70% to resume
+  probe_interval_min: 10  # during hold, take a probe frame every N minutes
+  park_after_min: 30      # hold longer than this => park
